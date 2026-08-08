@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You | Quersus</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f8fb;
+    color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#6aa9c9;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:white;
+}
+
+/* MAIN CONTENT */
+
+.container{
+    text-align:center;
+    padding:120px 20px;
+}
+
+.container h1{
+    color:#4a7a8c;
+    font-size:36px;
+}
+
+.container p{
+    max-width:600px;
+    margin:auto;
+    margin-top:15px;
+    line-height:1.6;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    text-decoration:none;
+    background:#4a90a4;
+    color:white;
+    padding:12px 26px;
+    border-radius:6px;
+    font-size:16px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#e6eff4;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Quersus</div>
+</nav>
+
+<div class="container">
+
+    <h1>Thank You for Your Patronage!</h1>
+
+    <p>
+    We sincerely appreciate your trust in Quersus. Your decision to learn with us
+    supports our mission to make education accessible, engaging, and meaningful.
+    We hope the course you selected helps you grow your knowledge and achieve
+    your goals. We look forward to continuing your learning journey with you.
+    </p>
+
+    <!-- Redirect Button -->
+    <a href="{{ url_for('courselist') }}" class="btn">
+        Back to Courses
+    </a>
+
+</div>
+
+<footer>
+© 2026 Quersus | Empowering Learning
+</footer>
+
+</body>
+</html>

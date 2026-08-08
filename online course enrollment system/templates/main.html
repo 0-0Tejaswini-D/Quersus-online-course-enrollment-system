@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quersus | Learn Without Limits</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f8fb;
+    color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#6aa9c9;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:white;
+}
+
+.admin-btn{
+    text-decoration:none;
+    color:white;
+    background:#4a90a4;
+    padding:8px 16px;
+    border-radius:5px;
+    font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+    color:#4a7a8c;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    margin-top:15px;
+    line-height:1.6;
+}
+
+.explore-btn{
+    display:inline-block;
+    margin-top:30px;
+    text-decoration:none;
+    background:#4a90a4;
+    color:white;
+    padding:12px 26px;
+    border-radius:6px;
+    font-size:16px;
+}
+
+/* CONTENT */
+
+.container{
+    width:80%;
+    margin:auto;
+    padding-bottom:40px;
+}
+
+.section{
+    margin-top:40px;
+    text-align:center;
+}
+
+.section h2{
+    color:#4a7a8c;
+}
+
+.section p{
+    max-width:750px;
+    margin:auto;
+    margin-top:10px;
+    line-height:1.7;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#e6eff4;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Quersus</div>
+
+    <!-- Admin Login (Top Right) -->
+    <a href="{{ url_for('adminlogin') }}" class="admin-btn">
+        Admin Login
+    </a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to Quersus</h1>
+
+    <p>
+    Discover meaningful learning experiences designed to help you grow your
+    knowledge and develop practical skills for the future.
+    </p>
+
+    <!-- Explore Courses Button -->
+    <a href="{{ url_for('courselist') }}" class="explore-btn">
+        Explore Courses
+    </a>
+</section>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Our Objective</h2>
+        <p>
+        Quersus aims to make learning simple, structured, and accessible for everyone.
+        Our objective is to provide carefully designed courses that guide learners
+        step by step, helping them build real skills and confidence. We strive to
+        bridge the gap between curiosity and expertise by offering a platform where
+        knowledge leads to opportunity.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>About Us</h2>
+        <p>
+        Quersus is built for curious learners who want a focused and supportive
+        learning environment. We believe education should be engaging and easy
+        to navigate, allowing learners to concentrate on growth rather than
+        complexity. By combining thoughtful course design with a clean and
+        distraction-free platform, Quersus helps learners progress toward
+        their academic and professional goals.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+© 2026 Quersus | Empowering Learning
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Course</title>
+
+    <style>
+        body { 
+            background: #f4f8fb; color: #333; font-family: Arial, Helvetica, sans-serif;
+        }
+        input, textarea {
+            border-radius: 5px; padding: 8px; border: 1px solid #ccc; width: 100%; 
+        }
+        button {
+            background: #4a90a4; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer; 
+        }
+        button:hover {
+            background: #3a7383; 
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Edit Course</h2>
+    <div style="display:flex; justify-content:center; align-items:center; height:80vh;">
+
+    <form method="POST">
+
+        <div>
+            <label>Name:</label>
+            <input type="text" name="name" value="{{ course.name }}" required>
+        </div>
+
+        <div>
+            <label>Completion time:</label>
+            <input type="number" name="completiontime" value="{{ course.completiontime }}" required>
+        </div>
+
+        <div>
+            <label>Course lecturer:</label>
+            <input type="text" name="lecturer" value="{{ course.lecturer }}" required>
+        </div>
+
+        <div>
+            <label>Description:</label>
+            <textarea name="description" rows="5" required>{{ course.description }}</textarea>
+        </div>
+
+        <button type="submit">Update</button>
+
+    </form>
+    </div>
+
+</body>
+</html>
+
+#dinja:allows us to mix html with python

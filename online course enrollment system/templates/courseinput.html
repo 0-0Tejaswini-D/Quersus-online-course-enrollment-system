@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.formbox {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+</style>
+    </head>
+    <body>
+        <div class="formbox">
+            <h2>Add Course</h2>
+            <form method="post">
+            <div><label for="name">Name:</label>
+            <input type="text" name="name" id="name" required></div>
+            <div><label for="completiontime">Completion time:</label>
+            <input type="number" name="completiontime" id="completiontime" required></div>
+            <div><label for="lecturer">Course lecturer:</label>
+            <input type="text" name="lecturer" id="lecturer" required></div>
+            <div><label for="description">Course Description</label><br>
+            <textarea name="description" rows="6" cols="50"
+            placeholder="Enter course description..." required></textarea></div>
+            <div><button type="submit">Add Course</button></div>
+            </form>
+        </div>
+    </body>
+</html>
